@@ -1,0 +1,13 @@
+# Node modules folder (bahut heavy files hoti hain)
+node_modules/
+
+# Environment file (API keys, passwords wagairah hota hai)
+.env
+
+# Logs (server ke runtime logs)
+logs
+*.log
+
+# System files (Windows ya Mac ke)
+.DS_Store
+Thumbs.db
